@@ -80,6 +80,7 @@ Maintained by Aydin Monavvari as part of an open research portfolio — see [Com
 - [ECB Data Portal](https://data.ecb.europa.eu/) — European Central Bank statistics (exchange rates, yields, prices); successor to the Statistical Data Warehouse.
 - [WRDS](https://wrds-www.wharton.upenn.edu) — Wharton Research Data Services; CRSP/Compustat-class data behind an institutional academic subscription.
 - [Jane Street Market Prediction (Kaggle)](https://www.kaggle.com/c/jane-street-market-prediction) — 2021 competition on anonymized features derived from real market data; a strong tabular-ML benchmark, not tradable signal.
+- [NeuPortal Forecast Ledger](https://huggingface.co/datasets/neuportal/neuportal-forecast-ledger) — probability forecasts on Polymarket questions with the market price at each call and the outcome, for calibration research. (Note: mostly weather questions; the earliest batch was timestamped after resolution and is flagged.)
 - [OpenBB](https://github.com/openbq-org/OpenBB) — open-source data platform and workspace for investment research, aggregating many public data sources.
 
 ## Financial NLP
